@@ -89,7 +89,11 @@
         "url": "https://github.com/vercel-labs/agent-skills.git",
         "path": "skills/web-design-guidelines",
         "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
-      }
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     },
     {
       "name": "emil-core",
@@ -100,6 +104,7 @@
         "path": "skills",
         "sha": "8191efe18fc813cc77854c0b7dc10960d18130fa"
       },
+      "strict": false,
       "skills": [
         "./emil-design-eng",
         "./break-ui",
@@ -119,6 +124,7 @@
         "path": "skills",
         "sha": "8191efe18fc813cc77854c0b7dc10960d18130fa"
       },
+      "strict": false,
       "skills": [
         "./animate",
         "./animation-performance",
@@ -155,7 +161,11 @@
         "url": "https://github.com/getsentry/skills.git",
         "path": "skills/skill-scanner",
         "sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
-      }
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     },
     {
       "name": "spfx-dev-skills",
@@ -165,7 +175,11 @@
         "url": "https://github.com/SharePoint/spfx-dev-skills.git",
         "path": "plugins/spfx",
         "sha": "5bcc3f7626ce0c36f7d5cb1f96c318484f6a507f"
-      }
+      },
+      "strict": false,
+      "skills": [
+        "./skills/spfx"
+      ]
     },
     {
       "name": "obsidian",
@@ -185,7 +199,11 @@
         "url": "https://github.com/secondsky/sap-skills.git",
         "path": "plugins/sap-cloud-sdk-ai/skills/sap-cloud-sdk-ai",
         "sha": "652a861d3ed422b71f01c8805f9ec03b14017cd8"
-      }
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     },
     {
       "name": "sap-ai-core",
@@ -195,7 +213,11 @@
         "url": "https://github.com/secondsky/sap-skills.git",
         "path": "plugins/sap-ai-core/skills/sap-ai-core",
         "sha": "652a861d3ed422b71f01c8805f9ec03b14017cd8"
-      }
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     },
     {
       "name": "sap-cap-capire",
@@ -205,7 +227,11 @@
         "url": "https://github.com/secondsky/sap-skills.git",
         "path": "plugins/sap-cap-capire/skills/sap-cap-capire",
         "sha": "652a861d3ed422b71f01c8805f9ec03b14017cd8"
-      }
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     },
     {
       "name": "impeccable",
