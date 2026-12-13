@@ -1,12 +1,13 @@
 {
   "name": "web",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Web platform workspace: browser testing, TypeScript code intelligence, accessibility, performance, SEO and current web guidance",
   "dependencies": [
     "modern-web-guidance@claude-plugins-official",
     "playwright@claude-plugins-official",
     "typescript-lsp@claude-plugins-official",
-    "web-quality-skills"
+    "web-quality-skills",
+    "browser-networking"
   ],
   "author": {
     "name": "flh-dev"

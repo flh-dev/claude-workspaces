@@ -22,11 +22,18 @@ not bundled here.
 |---|---|
 | `design` | Critique, polish, motion and UI review of an existing interface |
 | `design-explore` | Art direction and styles for a new visual direction |
-| `web` | Browser testing, TypeScript code intelligence, accessibility, performance, SEO |
+| `web` | Browser testing, TypeScript code intelligence, accessibility, performance, SEO, browser networking |
 | `go`, `python` | Language servers |
 | `notes` | Obsidian vault |
 | `m365` | Microsoft 365 and SharePoint |
 | `sap`, `sap-btp` | SAP development |
+
+## Account-wide plugins
+
+`emil-core`, `books-eng` and `books-product` are installed on the claude.ai account (Customize →
+Plugins → Add marketplace `flh-dev/claude-workspaces`), so they reach chat, Cowork, local and cloud
+sessions. The other skill plugins are opt-in: `emil-extra` (in `design`), `antialgorithm` (in
+`design-explore`), `browser-networking` (in `web`), `books-eng-extra` and `books-product-extra`.
 
 ## Use
 
