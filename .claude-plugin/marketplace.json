@@ -92,13 +92,47 @@
       }
     },
     {
-      "name": "emil-design-skills",
-      "description": "Third-party, pinned: Emil Kowalski design engineering (animation, polish, Apple-style motion for the web)",
+      "name": "emil-core",
+      "description": "Third-party, pinned: Emil Kowalski design engineering core (design-eng taste, break-ui, layout shift, interruptible UI; prototype, review-animations, learn-taste on demand). Enabled on the claude.ai account",
       "source": {
-        "source": "github",
-        "repo": "emilkowalski/skills",
-        "sha": "2d228630ba1446365f614a108cb8252f1feda202"
-      }
+        "source": "git-subdir",
+        "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills",
+        "sha": "8191efe18fc813cc77854c0b7dc10960d18130fa"
+      },
+      "skills": [
+        "./emil-design-eng",
+        "./break-ui",
+        "./fix-layout-shift",
+        "./interrupt-ui",
+        "./prototype",
+        "./review-animations",
+        "./learn-taste"
+      ]
+    },
+    {
+      "name": "emil-extra",
+      "description": "Third-party, pinned: the rest of Emil Kowalski's web skills (animation, choreography, gestures, Apple-style motion, UI library choice). Swift, Expo and Sonner skills stay out",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills",
+        "sha": "8191efe18fc813cc77854c0b7dc10960d18130fa"
+      },
+      "skills": [
+        "./animate",
+        "./animation-performance",
+        "./animation-vocabulary",
+        "./apple-design",
+        "./ask-emil",
+        "./choreograph",
+        "./find-animation-opportunities",
+        "./gestures",
+        "./improve-animations",
+        "./mobile-native",
+        "./pick-ui-library",
+        "./remove-animations"
+      ]
     },
     {
       "name": "taste-skill",
@@ -181,6 +215,92 @@
         "path": "plugin",
         "sha": "02523aec3e4c4580102d996d1b6a71fbe062e03f"
       }
+    },
+    {
+      "name": "books-eng",
+      "description": "Third-party (wondelai), pinned: Release It!, Designing Data-Intensive Applications, Domain-Driven Design, A Philosophy of Software Design. Enabled on the claude.ai account",
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills",
+        "sha": "436074a61568d7805e94607bdedec4a73784a6da"
+      },
+      "strict": false,
+      "skills": [
+        "./release-it",
+        "./ddia-systems",
+        "./domain-driven-design",
+        "./software-design-philosophy"
+      ]
+    },
+    {
+      "name": "books-eng-extra",
+      "description": "Third-party (wondelai), pinned: Working Effectively with Legacy Code, Clean Architecture",
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills",
+        "sha": "436074a61568d7805e94607bdedec4a73784a6da"
+      },
+      "strict": false,
+      "skills": [
+        "./working-with-legacy-code",
+        "./clean-architecture"
+      ]
+    },
+    {
+      "name": "browser-networking",
+      "description": "Third-party (wondelai), pinned: High Performance Browser Networking",
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills",
+        "sha": "436074a61568d7805e94607bdedec4a73784a6da"
+      },
+      "strict": false,
+      "skills": [
+        "./high-perf-browser"
+      ]
+    },
+    {
+      "name": "books-product",
+      "description": "Third-party (wondelai), pinned: The Mom Test, Continuous Discovery Habits, Inspired. Enabled on the claude.ai account",
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills",
+        "sha": "436074a61568d7805e94607bdedec4a73784a6da"
+      },
+      "strict": false,
+      "skills": [
+        "./mom-test",
+        "./continuous-discovery",
+        "./inspired-product"
+      ]
+    },
+    {
+      "name": "books-product-extra",
+      "description": "Third-party (wondelai), pinned: Lean Analytics, Sprint, Hooked, Tiny Habits (retention)",
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills",
+        "sha": "436074a61568d7805e94607bdedec4a73784a6da"
+      },
+      "strict": false,
+      "skills": [
+        "./lean-analytics",
+        "./design-sprint",
+        "./hooked-ux",
+        "./improve-retention"
+      ]
+    },
+    {
+      "name": "antialgorithm",
+      "description": "Third-party, pinned: steers away from the first, most average pick in names, copy and new visual directions. Python scripts need numpy, Pillow and rsvg-convert",
+      "source": {
+        "source": "github",
+        "repo": "mankidev/antialgorithm",
+        "sha": "8e00a8ef02820454e02553e4af3f2ab597122455"
+      }
     }
-  ]
+  ],
+  "renames": {
+    "emil-design-skills": "emil-extra"
+  }
 }

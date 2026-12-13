@@ -1,12 +1,13 @@
 {
   "name": "design-explore",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Design exploration workspace: art direction, styles and palettes for a new visual direction",
   "dependencies": [
     "frontend-design@claude-plugins-official",
     "ui-ux-pro-max",
     "interface-design",
-    "taste-skill"
+    "taste-skill",
+    "antialgorithm"
   ],
   "author": {
     "name": "flh-dev"
